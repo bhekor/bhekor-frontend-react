@@ -6,7 +6,7 @@ import type { SharedData } from "./hooks/useAdmin";
 import type { ComponentType } from "react";
 import { ToastProvider } from "./notifications/ToastProvider";
 import { notifyLaravelFlashFromPageProps } from "@core/notifications/integrations/laravel";
-import { setAdminPath } from "../../../../packages/admin-core/src/lib/admin-url";
+import { setAdminPath } from "../../packages/admin-core/src/lib/admin-url";
 
 const pages = import.meta.glob<{ default: ComponentType }>("./pages/**/*.tsx");
 let site = import.meta.env.VITE_APP_NAME || "Branble CMS";

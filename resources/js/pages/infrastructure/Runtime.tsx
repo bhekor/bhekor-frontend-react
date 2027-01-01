@@ -7,8 +7,8 @@ import {
   checkedTime,
   runtimeRows,
   type Infrastructure,
-} from "../../../../../../packages/admin-core/src/lib/infrastructure";
-import "../../../../../../packages/admin-core/src/styles/infrastructure.css";
+} from "../../../../packages/admin-core/src/lib/infrastructure";
+import "../../../../packages/admin-core/src/styles/infrastructure.css";
 import Health from "./Health";
 
 export default function Runtime({ runtime, checks, checked_at }: Infrastructure) {

@@ -1,5 +1,5 @@
 import { Activity, CircleCheck, Database, Globe, HardDrive, TriangleAlert } from "lucide-react";
-import { checkSummary, type HealthCheck } from "../../../../../../packages/admin-core/src/lib/infrastructure";
+import { checkSummary, type HealthCheck } from "../../../../packages/admin-core/src/lib/infrastructure";
 
 const icons = { website: Globe, database: Database, storage: HardDrive };
 

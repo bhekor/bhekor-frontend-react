@@ -1,5 +1,5 @@
 import {expect,it} from 'vitest';
-import {cloneDocument, ensureUniversalDocument, findElement, unavailableWidgets} from '../../../packages/admin-core/src/lib/builder-document';
+import {cloneDocument, ensureUniversalDocument, findElement, unavailableWidgets} from '../packages/admin-core/src/lib/builder-document';
 
 it('keeps extension fields, child identities and responsive data when editing a cloned document',()=>{
     const raw = {

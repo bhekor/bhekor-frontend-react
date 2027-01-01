@@ -37,5 +37,6 @@
     "vite": "^6.0.3",
     "vitest": "^3.2.0",
     "ziggy-js": "^2.4.2"
-  }
+  },
+  "name": "branble-frontend-react"
 }

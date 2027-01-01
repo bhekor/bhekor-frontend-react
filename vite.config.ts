@@ -11,9 +11,9 @@ import { existsSync } from "node:fs";
 // Resolve all browser dependencies from this frontend's installation.
 export default defineConfig(({ mode }) => ({
   build: { emptyOutDir: true },
-  envDir: "../backend-php",
+  envDir: ".",
   server: {
-    fs: { allow: [path.resolve("."), path.resolve("../../packages/admin-core/src")].filter(existsSync) },
+    fs: { allow: [path.resolve("."), path.resolve("./packages/admin-core/src")].filter(existsSync) },
   },
   plugins: [
     react(),
@@ -22,10 +22,10 @@ export default defineConfig(({ mode }) => ({
       : [
           laravel({
             input: ["resources/js/app.tsx", "resources/css/dashboard-shortcut.css"],
-            publicDirectory: "../backend-php/public",
-            buildDirectory: "build-react",
-            hotFile: "../backend-php/public/react.hot",
-            refresh: ["../backend-php/resources/views/app.blade.php"],
+            publicDirectory: "public",
+            buildDirectory: "build",
+            hotFile: "public/hot",
+            refresh: ["resources/views/app.blade.php"],
           }),
         ]),
   ],
@@ -33,7 +33,7 @@ export default defineConfig(({ mode }) => ({
     alias: {
       "@fonts": path.resolve("resources/data/google-fonts.json"),
       "@": path.resolve("resources/js"),
-      "@core": path.resolve("../../packages/admin-core/src"),
+      "@core": path.resolve("./packages/admin-core/src"),
     },
     dedupe: ["react", "react-dom", "@inertiajs/core", "@inertiajs/react"],
   },
@@ -107,7 +107,7 @@ export default defineConfig(({ mode }) => ({
             },
           },
           darkMode: "class",
-          content: ["./resources/js/**/*.tsx", "../../packages/admin-core/src/notifications/ui/**/*.ts"],
+          content: ["./resources/js/**/*.tsx", "./packages/admin-core/src/notifications/ui/**/*.ts"],
         }),
         autoprefixer(),
       ],

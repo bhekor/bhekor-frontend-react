@@ -10,7 +10,7 @@ import {
   Pencil,
   Users,
 } from "lucide-react";
-import { adminUrl } from "../../../../../packages/admin-core/src/lib/admin-url";
+import { adminUrl } from "../../../packages/admin-core/src/lib/admin-url";
 import { url } from "../lib/routes";
 import type { DashboardData } from "./types";
 const format = new Intl.NumberFormat().format;
