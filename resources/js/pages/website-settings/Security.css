@@ -1,0 +1,81 @@
+article[data-se6ee77c70],
+aside[data-se6ee77c70] {
+    border-radius: 14px;
+    background: white;
+    box-shadow: var(--admin-card-shadow);
+    color: #17172b;
+    font-size: 13px;
+    line-height: 1.25rem;
+    font-weight: 600;
+    letter-spacing: normal;
+}
+article[data-se6ee77c70] {
+    container-type: inline-size;
+    padding: 16px;
+}
+aside[data-se6ee77c70] {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+header[data-se6ee77c70] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+header > span[data-se6ee77c70] {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #f0e5ff;
+    color: var(--color-violet-700, #6d28d9);
+}
+header svg[data-se6ee77c70],
+aside h2 svg[data-se6ee77c70] {
+    width: 24px;
+    height: 24px;
+}
+h2[data-se6ee77c70] {
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+    color: #141427;
+}
+p[data-se6ee77c70],
+small[data-se6ee77c70] {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #25243b;
+}
+header p[data-se6ee77c70] {
+    margin-top: 2px;
+}
+article input[data-se6ee77c70]:not([type='checkbox'], [type='radio']),
+article textarea[data-se6ee77c70] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    background: var(--admin-control-fill);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.25rem;
+    letter-spacing: normal;
+    border: 0;
+    border-radius: 9px;
+    padding-inline: 12px;
+}
+article input[data-se6ee77c70]:not([type='checkbox'], [type='radio']) {
+    height: 37px;
+}
+.switch[data-se6ee77c70] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}

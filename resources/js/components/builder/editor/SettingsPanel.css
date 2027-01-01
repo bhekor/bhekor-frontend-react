@@ -1,0 +1,180 @@
+
+.inspector[data-s045010f3e] {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    flex: 1;
+    background: #faf9fc;
+    color: #211f35;
+    font-size: 13px;
+}
+.selection[data-s045010f3e] {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 11px 14px;
+    border-bottom: 1px solid #e9e7f0;
+    background: white;
+}
+.selection strong[data-s045010f3e] {
+    font-size: 14px;
+    letter-spacing: -0.02em;
+    margin-left: 6px;
+}
+.selection button[data-s045010f3e],
+.widget-icon[data-s045010f3e],
+.device[data-s045010f3e] {
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 7px;
+    color: #68647d;
+}
+.selection[data-s045010f3e] svg {
+    width: 15px;
+    height: 15px;
+}
+.widget-icon[data-s045010f3e],
+.selection button[data-s045010f3e]:hover,
+.device[data-s045010f3e] {
+    background: #f3eeff;
+    color: #7027de;
+}
+.selection .delete[data-s045010f3e]:hover {
+    background: #fff1f2;
+    color: #be123c;
+}
+.device[data-s045010f3e] {
+    margin-right: 3px;
+}
+.panel-body[data-s045010f3e] {
+    overflow: auto;
+    min-height: 0;
+    padding-bottom: 28px;
+    scrollbar-width: thin;
+    scrollbar-color: #d8d4e7 transparent;
+}
+details[data-s045010f3e] {
+    background: white;
+    border-bottom: 1px solid #e7e5ee;
+}
+summary[data-s045010f3e] {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 45px;
+    font-size: 13px;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    padding: 0 16px;
+}
+summary[data-s045010f3e]::-webkit-details-marker {
+    display: none;
+}
+summary[data-s045010f3e]:hover {
+    background: #faf8ff;
+    color: #6924ce;
+}
+summary svg[data-s045010f3e] {
+    height: 15px;
+    width: 15px;
+    transform: rotate(-90deg);
+    transition: transform 0.16s;
+}
+details[open] > summary svg[data-s045010f3e] {
+    transform: none;
+    color: #7131cf;
+}
+.controls[data-s045010f3e] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+    padding: 2px 16px 17px;
+}
+.content section[data-s045010f3e] {
+    min-width: 0;
+}
+.content[data-s045010f3e] label {
+    font-size: 12px;
+    font-weight: 550;
+    color: #454058;
+}
+.content[data-s045010f3e] select,
+.content[data-s045010f3e] input:not([type='checkbox'], [type='range'], [type='color']),
+.controls[data-s045010f3e] textarea {
+    border: 1px solid #dfdde9;
+    border-radius: 7px;
+    font-size: 12px;
+    background-color: white;
+    box-shadow: none;
+    color: #242038;
+    width: 100%;
+    padding: 8px 10px;
+    min-height: 34px;
+}
+.content[data-s045010f3e] select {
+    padding: 0 26px 0 10px;
+}
+.controls[data-s045010f3e] textarea {
+    line-height: 1.6;
+    resize: vertical;
+}
+.inspector[data-s045010f3e] :is(input, textarea, select, button, summary):focus-visible {
+    outline: 2px solid #9560ed;
+    outline-offset: 1px;
+}
+.inspector[data-s045010f3e] :disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+.content[data-s045010f3e] input[type='checkbox'] {
+    border-radius: 4px;
+    color: #7126dc;
+    accent-color: #7126dc;
+}
+.content[data-s045010f3e] button {
+    font-size: 12px;
+}
+.visibility[data-s045010f3e] {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    justify-content: center;
+    color: #6626be;
+    background: #f4efff;
+    border-radius: 7px;
+    padding: 9px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.help[data-s045010f3e] {
+    font-size: 11px;
+    line-height: 1.5;
+    color: #696581;
+}
+.media-tile[data-s045010f3e] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 108px;
+    background: #f8f6ff;
+    border: 1px dashed #c8b8ed;
+    border-radius: 8px;
+    color: #6930c2;
+    font-weight: 600;
+    overflow: hidden;
+}
+.media-tile img[data-s045010f3e] {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+.media-tile[data-s045010f3e]:hover {
+    background: #f0eaff;
+}

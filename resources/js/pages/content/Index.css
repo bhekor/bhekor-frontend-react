@@ -1,0 +1,42 @@
+
+.content-library[data-sfc2babec1],
+.content-library select[data-sfc2babec1],
+.content-library form button[data-sfc2babec1],
+.row-actions button[data-sfc2babec1] {
+    color: #242238;
+}
+.content-library select[data-sfc2babec1],
+.content-library form button[aria-pressed][data-sfc2babec1] {
+    border: 1px solid #dedce8;
+    background: white;
+}
+.content-library form button[aria-pressed='true'][data-sfc2babec1] {
+    color: #6d28d9;
+    background: #f3ecff;
+}
+.content-list[data-sfc2babec1] {
+    container-type: inline-size;
+}
+@container (min-width: 760px) {
+.content-row[data-sfc2babec1] {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 150px 17% 205px 40px;
+}
+.row-title[data-sfc2babec1] {
+        padding-right: 1rem;
+}
+.row-actions[data-sfc2babec1] {
+        position: static;
+}
+.mobile-label[data-sfc2babec1] {
+        display: none;
+}
+}
+.dark .content-library {
+    color: #eceaf6;
+}
+.dark .content-library select,.dark .content-library form button,.dark .row-actions button {
+    color: #eceaf6;
+    background: #252439;
+    border-color: #45435b;
+}

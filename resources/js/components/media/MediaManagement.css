@@ -1,0 +1,19 @@
+
+.media-page[data-s43925117a] { background: #f8f7fb;
+}
+.media-main[data-s43925117a] { height: calc(100vh - 62px); min-height: 0; overflow: hidden;
+}
+.media-layout[data-s43925117a] { min-height: 0;
+}
+.media-layout > .media-side-panel[data-s43925117a] { height: 100%; max-height: 100%;
+}
+.media-content-panel[data-s43925117a] { height: 100%; min-height: 0; overflow-y: auto;
+}
+.selection-action-bar[data-s43925117a] { left: calc(545px + max(0px, (100vw - 1960px) / 2)); right: calc(356px + max(0px, (100vw - 1960px) / 2));
+}
+@media (max-width: 1279px) {
+.selection-action-bar[data-s43925117a] { left: 0; right: 0;
+}
+}
+.media-thumb[data-s43925117a] { background: linear-gradient(145deg,#e8e3f6,#f7f5fb);
+}

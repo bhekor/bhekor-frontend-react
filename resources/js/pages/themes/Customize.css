@@ -1,0 +1,17 @@
+
+html.theme-customizer-open,
+html.theme-customizer-open body,
+html.theme-customizer-open #app {
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+}
+html.theme-customizer-open #app > div {
+    height: 100dvh;
+    max-height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+}
+html.theme-customizer-open .customizer-preview iframe {
+    overflow: auto;
+}

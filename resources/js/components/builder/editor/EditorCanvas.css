@@ -1,0 +1,22 @@
+
+.reordering > [role='group'][data-s68858f77b],
+.reordering > .add-section[data-s68858f77b] {
+    pointer-events: none;
+    opacity: 0;
+}
+.add-section[data-s68858f77b] {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border: 1px solid white;
+    border-radius: 999px;
+    background: linear-gradient(#9145f6, #641ddb);
+    padding: 5px 14px;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px #46149130;
+}
+.add-section[data-s68858f77b]:hover {
+    background: #641ddb;
+}

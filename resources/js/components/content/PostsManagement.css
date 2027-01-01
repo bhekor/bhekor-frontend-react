@@ -1,0 +1,17 @@
+
+.posts-page[data-s207128455] { background: #f8f7fb;
+}
+.post-thumb[data-s207128455] { background: linear-gradient(140deg,#e3d7ff,#9b77ed 55%,#4c22a7);
+}
+.thumb-landscape[data-s207128455] { background: linear-gradient(145deg,#fae9dc,#a8b6e5 48%,#313b73);
+}
+.thumb-editor[data-s207128455] { background: linear-gradient(140deg,#30076f,#8a4df0 58%,#e5ccff);
+}
+.thumb-theme[data-s207128455] { background: linear-gradient(140deg,#faf6ff,#d5c1ff 52%,#6933bd);
+}
+.thumb-rocket[data-s207128455] { background: radial-gradient(circle at 60% 45%,#a44bff,#321071 68%);
+}
+.thumb-code[data-s207128455] { background: linear-gradient(135deg,#171729,#252542);
+}
+.thumb-plant[data-s207128455] { background: linear-gradient(135deg,#e4ded0,#f5f0e7 55%,#b7c88e);
+}

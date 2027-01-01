@@ -1,0 +1,17 @@
+input.admin-checkbox:checked,
+input.admin-checkbox:indeterminate {
+  border-color: #7c3aed;
+  background-image: var(--checkbox-mark), linear-gradient(#8b35f2, #641ddb);
+  background-size: 75% 75%, cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+input.admin-checkbox:checked {
+  --checkbox-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m4 12 5 5L20 6' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+input.admin-checkbox:indeterminate {
+  --checkbox-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12h14' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+@media (forced-colors: active) {
+  input.admin-checkbox { appearance: auto; }
+}

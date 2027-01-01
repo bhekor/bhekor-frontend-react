@@ -1,0 +1,14 @@
+
+button[data-s83a12c35a] {
+    height: 42px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+.secondary[data-s83a12c35a] {
+    background: var(--admin-control-fill);
+    color: #17172b;
+}
+.secondary[data-s83a12c35a]:hover {
+    background: var(--admin-control-fill-hover);
+}

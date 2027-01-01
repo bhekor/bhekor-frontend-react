@@ -1,0 +1,21 @@
+
+.editor-pane-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(24 24 24 / 22%) transparent;
+}
+.editor-pane-scroll::-webkit-scrollbar {
+    width: 4px;
+}
+.editor-pane-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+.editor-pane-scroll::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: rgb(24 24 24 / 18%);
+}
+.editor-pane-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgb(24 24 24 / 32%);
+}
+.editor-pane-scroll::-webkit-scrollbar-corner {
+    background: transparent;
+}

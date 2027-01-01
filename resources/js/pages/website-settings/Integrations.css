@@ -1,0 +1,199 @@
+
+.panels[data-s2b64a2d8b] {
+    display: grid;
+    gap: 14px;
+    min-width: 0;
+}
+@media (min-width: 1280px) {
+.panels[data-s2b64a2d8b] {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.07fr);
+}
+}
+.api[data-s2b64a2d8b] {
+    display: grid;
+    gap: 13px;
+}
+.field[data-s2b64a2d8b] {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+}
+.field label[data-s2b64a2d8b] {
+    width: 31%;
+}
+.field input[data-s2b64a2d8b] {
+    flex: 1;
+}
+button[data-s2b64a2d8b] {
+    cursor: pointer;
+}
+article button[data-s2b64a2d8b] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 31px;
+    background: linear-gradient(white, #f6f6fe);
+    border-radius: 9px;
+}
+article button[data-s2b64a2d8b]:hover {
+    background: #efe7ff;
+}
+article button svg[data-s2b64a2d8b] {
+    width: 18px;
+    height: 18px;
+}
+.field button[data-s2b64a2d8b] {
+    height: 37px;
+    width: 45px;
+}
+.field .eye[data-s2b64a2d8b] {
+    position: absolute;
+    right: 2px;
+    top: 0;
+    border: none;
+    background: none;
+}
+.service[data-s2b64a2d8b] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 117px;
+    align-items: center;
+    gap: 9%;
+    min-height: 39px;
+    border-radius: 9px;
+    padding: 3px 6px;
+}
+.service[data-s2b64a2d8b]:is(:hover, :focus-within) {
+    background: #f8f6fd;
+}
+.service label[data-s2b64a2d8b] {
+    display: grid;
+    grid-template-columns: 60px 1fr 49px;
+    align-items: center;
+    cursor: pointer;
+}
+article:nth-child(even) .service[data-s2b64a2d8b] {
+    gap: 14%;
+}
+article:nth-child(2) .service[data-s2b64a2d8b] {
+    min-height: 36px;
+}
+article:nth-child(5) .service[data-s2b64a2d8b] {
+    gap: 12%;
+}
+@container (max-width:455px) {
+.services[data-s2b64a2d8b],
+    .api[data-s2b64a2d8b] {
+        padding-inline: 0;
+}
+.panels article .service[data-s2b64a2d8b] {
+        gap: 6px;
+}
+.service label[data-s2b64a2d8b] {
+        grid-template-columns: 36px 1fr 52px;
+}
+.field label[data-s2b64a2d8b] {
+        width: 25%;
+}
+.field input[data-s2b64a2d8b] {
+        padding: 0 5px;
+}
+}
+@container (max-width:345px) {
+.panels article .service[data-s2b64a2d8b] {
+        grid-template-columns: 1fr 34px;
+}
+.service button[data-s2b64a2d8b] {
+        font-size: 0;
+        gap: 0;
+}
+.field[data-s2b64a2d8b] {
+        flex-wrap: wrap;
+}
+.field label[data-s2b64a2d8b] {
+        width: 100%;
+}
+}
+
+article[data-s2b64a2d8b],
+aside[data-s2b64a2d8b] {
+    border-radius: 14px;
+    background: white;
+    box-shadow: var(--admin-card-shadow);
+    color: #17172b;
+    font-size: 13px;
+    line-height: 1.25rem;
+    font-weight: 600;
+    letter-spacing: normal;
+}
+article[data-s2b64a2d8b] {
+    container-type: inline-size;
+    padding: 16px;
+}
+aside[data-s2b64a2d8b] {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+header[data-s2b64a2d8b] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+header > span[data-s2b64a2d8b] {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #f0e5ff;
+    color: var(--color-violet-700, #6d28d9);
+}
+header svg[data-s2b64a2d8b],
+aside h2 svg[data-s2b64a2d8b] {
+    width: 24px;
+    height: 24px;
+}
+h2[data-s2b64a2d8b] {
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+    color: #141427;
+}
+p[data-s2b64a2d8b],
+small[data-s2b64a2d8b] {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #25243b;
+}
+header p[data-s2b64a2d8b] {
+    margin-top: 2px;
+}
+article input[data-s2b64a2d8b]:not([type='checkbox'], [type='radio']),
+article textarea[data-s2b64a2d8b] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    background: var(--admin-control-fill);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.25rem;
+    letter-spacing: normal;
+    border: 0;
+    border-radius: 9px;
+    padding-inline: 12px;
+}
+article input[data-s2b64a2d8b]:not([type='checkbox'], [type='radio']) {
+    height: 37px;
+}
+.switch[data-s2b64a2d8b] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}

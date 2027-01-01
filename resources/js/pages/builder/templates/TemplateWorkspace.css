@@ -1,0 +1,47 @@
+
+.template-workspace main {
+    container-type: inline-size;
+}
+.template-workspace .template-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+}
+@container (min-width: 46rem) {
+.template-workspace .template-columns {
+        grid-template-columns: minmax(0, 1.5fr) minmax(19rem, 1fr);
+}
+}
+.template-workspace .template-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    padding: 1.25rem;
+    border-color: transparent;
+    border-radius: 13px;
+    background: white;
+    box-shadow:
+        0 1px 2px rgb(22 18 42 / 4%),
+        0 8px 22px rgb(42 32 78 / 5%);
+}
+@media (max-width: 420px) {
+.template-workspace .template-card {
+        padding: 0.875rem;
+}
+}
+.template-workspace :is(input:not([type]), input[type='text'], textarea) {
+    width: 100%;
+    border-radius: 10px;
+    background: #f8f7fb;
+    border: 1px solid #e0dce9;
+    min-height: 42px;
+    padding: 10px 12px;
+    font-size: 14px;
+    line-height: 20px;
+    color: #25243b;
+    box-shadow: none;
+}
+.template-workspace :is(input, textarea):focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 2px;
+}

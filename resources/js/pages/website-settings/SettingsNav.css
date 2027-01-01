@@ -1,0 +1,13 @@
+
+/* Keep the existing fields mounted so a cancelled visit preserves edits. */
+.settings-editor .settings-loading.tab-placeholder ~ * {
+    display: none;
+}
+.settings-editor:has(.tab-placeholder) > footer {
+    visibility: hidden;
+}
+@media (min-width: 1280px) {
+.settings-editor .tab-placeholder {
+        grid-column: 2 / -1;
+}
+}

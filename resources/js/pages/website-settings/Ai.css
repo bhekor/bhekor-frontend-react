@@ -1,0 +1,28 @@
+
+h2[data-sa5300fc51] {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+h2 svg[data-sa5300fc51] {
+    color: #721ce2;
+    width: 21px;
+}
+label[data-sa5300fc51] {
+    font-weight: 600;
+}
+p[data-sa5300fc51] {
+    font-size: 13px;
+    font-weight: 400;
+    color: #65637b;
+    margin-top: 6px;
+}
+.field[data-sa5300fc51] {
+@apply mt-2 h-[37px] rounded-[9px] border-0 text-[13px] font-normal;
+}
+fieldset[data-sa5300fc51]:disabled {
+    opacity: 0.55;
+}
